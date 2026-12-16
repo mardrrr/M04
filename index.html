@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GastroAlcalá</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.svg" alt="GastroAlcalá" width="220">
+    <div class="controles">
+      <button type="button" id="tema">Modo oscuro</button>
+      <button type="button" id="menos" aria-label="Reducir texto">A−</button>
+      <button type="button" id="mas-texto" aria-label="Aumentar texto">A+</button>
+      <button type="button" id="ver-menu" aria-controls="menu" aria-expanded="true">Ocultar menú</button>
+    </div>
+    <nav id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#restaurantes">Restaurantes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio">
+      <h1>GastroAlcalá</h1>
+      <p>Bares y restaurantes de Alcalá de Henares y alrededores.</p>
+    </section>
+    <section id="restaurantes">
+      <h2>Restaurantes y bares</h2>
+      <button type="button" id="ver-filtros" aria-controls="filtros" aria-expanded="true">Ocultar filtros</button>
+      <form id="filtros" role="search">
+        <label>Buscar por nombre
+          <input type="search" id="buscador" placeholder="Nombre del local">
+        </label>
+        <label>Tipo de comida
+          <select id="tipo"><option value="">Todos</option></select>
+        </label>
+      </form>
+      <p id="estado" aria-live="polite">Cargando locales…</p>
+      <div id="cargador" aria-hidden="true"></div>
+      <button type="button" id="reintentar" hidden>Reintentar</button>
+      <div id="lista"></div>
+      <button type="button" id="mas" hidden>Ver más</button>
+    </section>
+    <section id="contacto">
+      <h2>Recomienda un local</h2>
+      <form id="recomendar">
+        <label>Nombre del local <input name="local" required></label>
+        <label>¿Por qué lo recomiendas? <textarea name="motivo" rows="4" required></textarea></label>
+        <button type="submit">Enviar recomendación</button>
+        <p id="gracias" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Datos © colaboradores de OpenStreetMap</p>
+  </footer>
+  <script src="js/api.js"></script>
+  <script src="js/filtros.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
