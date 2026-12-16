@@ -1,5 +1,6 @@
 // Consumo de la API externa (Overpass / OpenStreetMap)
-const API_URL = 'https://overpass-api.de/api/interpreter';
+const API_URL = 'https://overpass.private.coffee/api/interpreter';
+// se modifica para evitr sobrecarga en la API//
 // Bares, pubs y restaurantes a menos de 8 km del centro de Alcalá de Henares
 const CONSULTA = '[out:json][timeout:25];nwr["amenity"~"^(restaurant|bar|pub)$"]["name"](around:8000,40.4818,-3.3643);out center tags;';
 const COCINAS = {
