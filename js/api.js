@@ -1,6 +1,8 @@
 // Consumo de la API externa (Overpass / OpenStreetMap)
-const API_URL = 'https://overpass.private.coffee/api/interpreter';
-// se modifica para evitr sobrecarga en la API//
+const API_URLS = [
+  'https://overpass.private.coffee/api/interpreter',
+  'https://maps.vk.com/osm/tools/overpass/api/interpreter'
+];
 // Bares, pubs y restaurantes a menos de 8 km del centro de Alcalá de Henares
 const CONSULTA = '[out:json][timeout:25];nwr["amenity"~"^(restaurant|bar|pub)$"]["name"](around:8000,40.4818,-3.3643);out center tags;';
 const COCINAS = {
@@ -29,16 +31,20 @@ function convertir({ tags, lat, lon, center }) {
 }
 
 async function obtenerLocales() {
-  const respuesta = await fetch(API_URL, {
-    method: 'POST',
-    body: new URLSearchParams({ data: CONSULTA }),
-    signal: AbortSignal.timeout(30000)
-  });
-  if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
-  const datos = await respuesta.json();
-  // Overpass puede responder 200 con un aviso de error y sin resultados
-  if (!Array.isArray(datos.elements) || (datos.remark && !datos.elements.length)) {
-    throw new Error(datos.remark || 'Respuesta no válida');
+  for (const url of API_URLS) {
+    try {
+      const respuesta = await fetch(url, {
+        method: 'POST',
+        body: new URLSearchParams({ data: CONSULTA }),
+        signal: AbortSignal.timeout(30000)
+      });
+      if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
+      const datos = await respuesta.json();
+      if (!datos.elements?.length) throw new Error(datos.remark || 'Sin resultados');
+      return datos.elements.map(convertir).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+    } catch (error) {
+      console.warn('Ha fallado ' + url, error);
+    }
   }
-  return datos.elements.map(convertir).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  throw new Error('Ningún servidor ha respondido');
 }
