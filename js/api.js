@@ -1,7 +1,7 @@
 // Consumo de la API externa (Overpass / OpenStreetMap)
 const API_URLS = [
-  'https://overpass.private.coffee/api/interpreter',
-  'https://maps.vk.com/osm/tools/overpass/api/interpreter'
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter'
 ];
 // Bares, pubs y restaurantes a menos de 8 km del centro de Alcalá de Henares
 const CONSULTA = '[out:json][timeout:25];nwr["amenity"~"^(restaurant|bar|pub)$"]["name"](around:8000,40.4818,-3.3643);out center tags;';
@@ -46,5 +46,8 @@ async function obtenerLocales() {
       console.warn('Ha fallado ' + url, error);
     }
   }
-  throw new Error('Ningún servidor ha respondido');
+   const copia = await fetch('assets/locales.json');
+  if (!copia.ok) throw new Error('Ningún servidor ha respondido');
+  const guardados = await copia.json();
+  return guardados.elements.map(convertir).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'))
 }
