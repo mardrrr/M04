@@ -1,0 +1,4182 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T19:04:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 498742965,
+      "lat": 40.4815783,
+      "lon": -3.396781,
+      "tags": {
+        "addr:housenumber": "43",
+        "addr:postcode": "28806",
+        "addr:street": "Avenida de Juan Carlos I",
+        "amenity": "restaurant",
+        "brand": "Vips",
+        "brand:wikidata": "Q66087862",
+        "cuisine": "asian",
+        "level": "0",
+        "name": "Suki"
+      }
+    },
+    {
+      "type": "node",
+      "id": 498742966,
+      "lat": 40.4818007,
+      "lon": -3.3961612,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Ginos",
+        "brand:wikidata": "Q98503664",
+        "cuisine": "italian",
+        "name": "Ginos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 530625157,
+      "lat": 40.4850021,
+      "lon": -3.3899962,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "amenity": "restaurant",
+        "name": "Quemada"
+      }
+    },
+    {
+      "type": "node",
+      "id": 825065322,
+      "lat": 40.4784167,
+      "lon": -3.3714581,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurant Bar Guiñol"
+      }
+    },
+    {
+      "type": "node",
+      "id": 825065545,
+      "lat": 40.4882624,
+      "lon": -3.3646848,
+      "tags": {
+        "amenity": "pub",
+        "check_date": "2025-05-11",
+        "name": "Café-bar Teide"
+      }
+    },
+    {
+      "type": "node",
+      "id": 831451915,
+      "lat": 40.479323,
+      "lon": -3.3704414,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Fogon de amos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 831451933,
+      "lat": 40.4805144,
+      "lon": -3.3682871,
+      "tags": {
+        "amenity": "pub",
+        "name": "The Green"
+      }
+    },
+    {
+      "type": "node",
+      "id": 831451939,
+      "lat": 40.478854,
+      "lon": -3.3698681,
+      "tags": {
+        "amenity": "pub",
+        "name": "Bar La Parada"
+      }
+    },
+    {
+      "type": "node",
+      "id": 868325617,
+      "lat": 40.4581531,
+      "lon": -3.4524871,
+      "tags": {
+        "addr:housenumber": "5",
+        "addr:street": "Avenida de la Unión Europea",
+        "amenity": "bar",
+        "name": "Kultura",
+        "old_name": "Indalo Tapas",
+        "opening_hours": "Mo-Th 09:00-24:00; Fr-Sa 09:00-01:00; Su off",
+        "source": "survey",
+        "website": "https://kultura.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1249093988,
+      "lat": 40.4614356,
+      "lon": -3.4401339,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "El Secreto del Soto",
+        "opening_hours": "07:00-01:00; Tu off",
+        "phone": "+34 914 95 42 40",
+        "source": "survey",
+        "website": "https://www.elsecretodelsoto.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1436910666,
+      "lat": 40.4557311,
+      "lon": -3.4519868,
+      "tags": {
+        "amenity": "bar",
+        "name": "El Castizo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1436910669,
+      "lat": 40.455409,
+      "lon": -3.4519252,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Encina"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1437023085,
+      "lat": 40.4590939,
+      "lon": -3.4483254,
+      "tags": {
+        "amenity": "restaurant",
+        "contact:instagram": "https://www.instagram.com/betaniatorrejon",
+        "cuisine": "colombian",
+        "name": "Betania",
+        "old_name": "El Soto",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1437023134,
+      "lat": 40.4592318,
+      "lon": -3.4482555,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "La Guitarra II",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1477320053,
+      "lat": 40.4838413,
+      "lon": -3.3638546,
+      "tags": {
+        "amenity": "pub",
+        "contact:phone": "+34 91 882 44 15",
+        "cuisine": "tapas",
+        "name": "Indalo",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1543569440,
+      "lat": 40.4587714,
+      "lon": -3.4498016,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Mancha",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1543569509,
+      "lat": 40.4593515,
+      "lon": -3.4482045,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Plaza de Austria",
+        "amenity": "bar",
+        "contact:phone": "+34 652 46 98 46",
+        "name": "Thothem Cocktail & Bar",
+        "old_name": "Tarantela",
+        "opening_hours": "Mo 18:00-24:00; Tu-We off; Th 18:00-24:00; Fr-Sa 18:00-02:00; Su 13:00-24:00",
+        "source": "survey",
+        "website": "https://www.saborea-madrid.com/gastronomia/thothem-cocktail/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1543569807,
+      "lat": 40.4588709,
+      "lon": -3.4493222,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ágape",
+        "opening_hours": "Tu off",
+        "phone": "+34 609 105 292",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1640227488,
+      "lat": 40.4821652,
+      "lon": -3.395314,
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:postcode": "28806",
+        "addr:street": "Avenida de Juan Carlos I",
+        "amenity": "restaurant",
+        "name": "Restaurante Cruz Blanca",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1705717488,
+      "lat": 40.4782735,
+      "lon": -3.3649647,
+      "tags": {
+        "amenity": "pub",
+        "name": "Louisiana Rock Bar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1705717512,
+      "lat": 40.4760087,
+      "lon": -3.3657506,
+      "tags": {
+        "amenity": "pub",
+        "name": "Tic Tac Rock Bar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1705717513,
+      "lat": 40.4779164,
+      "lon": -3.3656245,
+      "tags": {
+        "amenity": "pub",
+        "name": "Insomnio Rock Bar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1726866377,
+      "lat": 40.5062199,
+      "lon": -3.33278,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Blanco's de Julia",
+        "source": "knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1726866401,
+      "lat": 40.5062287,
+      "lon": -3.3323313,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Foster's Hollywood",
+        "brand:wikidata": "Q5864366",
+        "brand:wikipedia": "es:Foster's Hollywood",
+        "cuisine": "american",
+        "name": "Foster's Hollywood",
+        "source": "knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1726866405,
+      "lat": 40.5059743,
+      "lon": -3.332837,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Salad's & Co.",
+        "source": "knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1759575052,
+      "lat": 40.4956837,
+      "lon": -3.4167155,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Calle de Juan Oró",
+        "amenity": "restaurant",
+        "contact:mobile": "+34 670 60 22 55",
+        "email": "reservas@lacabanadeluz.com",
+        "name": "La Cabaña",
+        "opening_hours": "Mo-Fr 07:00-20:00;Sa 09:00-18:00; Su off",
+        "phone": "+34 91 830 6589"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1783611175,
+      "lat": 40.4417446,
+      "lon": -3.3608472,
+      "tags": {
+        "addr:city": "Villalbilla",
+        "addr:housenumber": "5",
+        "addr:postcode": "28810",
+        "addr:street": "Avenida de la Isabela de Braganza",
+        "addr:unit": "3",
+        "amenity": "restaurant",
+        "cuisine": "spanish;grill",
+        "email": "tierraysabor59@gmail.com",
+        "name": "Tierra y sabor",
+        "phone": "+34 633285955",
+        "website": "https://tierraysabor.es/",
+        "website:menu": "https://r.qamarero.com/gastro-tierra-y-sabor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736689,
+      "lat": 40.4777186,
+      "lon": -3.3620842,
+      "tags": {
+        "amenity": "bar",
+        "name": "Carolina"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736718,
+      "lat": 40.478183,
+      "lon": -3.3623709,
+      "tags": {
+        "amenity": "bar",
+        "name": "Los Alares",
+        "old_name": "Dorinda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736724,
+      "lat": 40.4781078,
+      "lon": -3.3629762,
+      "tags": {
+        "amenity": "bar",
+        "name": "Andeva",
+        "old_name": "El Albero"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736731,
+      "lat": 40.4783508,
+      "lon": -3.3645697,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Galayo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736745,
+      "lat": 40.4786107,
+      "lon": -3.3640298,
+      "tags": {
+        "amenity": "pub",
+        "name": "Larry's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024736748,
+      "lat": 40.4781501,
+      "lon": -3.3628995,
+      "tags": {
+        "amenity": "bar",
+        "name": "Las Flores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024848580,
+      "lat": 40.4775571,
+      "lon": -3.3681518,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Mesón Cabañón",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024870992,
+      "lat": 40.4812755,
+      "lon": -3.3683731,
+      "tags": {
+        "addr:housenumber": "101",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "pub",
+        "name": "Panadería Music Bar",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903804,
+      "lat": 40.4832472,
+      "lon": -3.3659388,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ambigú",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903805,
+      "lat": 40.4830227,
+      "lon": -3.3677211,
+      "tags": {
+        "addr:city": "Alcalá de Henares (Madrid)",
+        "addr:housenumber": "15",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Santiago",
+        "amenity": "restaurant",
+        "name": "El Rinconazo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903806,
+      "lat": 40.483637,
+      "lon": -3.3692712,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Bicicleta",
+        "old_name": "La Amistad"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903807,
+      "lat": 40.4836704,
+      "lon": -3.3690585,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Parra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903808,
+      "lat": 40.4824602,
+      "lon": -3.3659646,
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Carmen Calzado",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Mesón Las Cuadras de Rocinante",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903811,
+      "lat": 40.4820872,
+      "lon": -3.3668348,
+      "tags": {
+        "addr:housenumber": "45",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "pub",
+        "brewery": "yes",
+        "name": "Maimónides"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903812,
+      "lat": 40.4777469,
+      "lon": -3.370343,
+      "tags": {
+        "amenity": "bar",
+        "name": "Marbella"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2024903814,
+      "lat": 40.4805544,
+      "lon": -3.3729033,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Mesón Puerta Madrid"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2027166036,
+      "lat": 40.4785458,
+      "lon": -3.3685471,
+      "tags": {
+        "amenity": "bar",
+        "name": "Lounge drink La Corrala",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2027166037,
+      "lat": 40.4809511,
+      "lon": -3.3669538,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "3",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de los Escritorios",
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "drink:craft_beer": "yes",
+        "email": "imperialcraftbeer@gmail.com",
+        "name": "Imperial Craft Beer",
+        "old_name": "Mushka",
+        "opening_hours": "Mo 09:00-16:00; Tu-Th 09:00-00:00; Fr 09:00-03:00; Sa 13:00-03:00; Su 13:00-00:00",
+        "phone": "+34918831684",
+        "website": "https://www.imperialcraftbeer.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2040606218,
+      "lat": 40.4539113,
+      "lon": -3.3431133,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Restaurante el Gurugú"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2138164751,
+      "lat": 40.4562629,
+      "lon": -3.4484677,
+      "tags": {
+        "amenity": "bar",
+        "name": "Tu Casa",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2160906076,
+      "lat": 40.4731464,
+      "lon": -3.3728133,
+      "tags": {
+        "addr:street": "Calle San Vidal",
+        "amenity": "restaurant",
+        "name": "La Mezquita"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2274365590,
+      "lat": 40.5051065,
+      "lon": -3.3720355,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-07-27",
+        "name": "Tupamaro",
+        "source": "survey",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2300828887,
+      "lat": 40.4749327,
+      "lon": -3.3745575,
+      "tags": {
+        "amenity": "bar",
+        "name": "Bar Cascorro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2364166815,
+      "lat": 40.482565,
+      "lon": -3.355099,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Paseo de la Alameda",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Mayca"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2409782875,
+      "lat": 40.4587463,
+      "lon": -3.449907,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ca' Tabla",
+        "old_name": "Heladería Diamante Azul",
+        "source": "survey",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2602065836,
+      "lat": 40.4843765,
+      "lon": -3.3538895,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "10",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de Juan de Soto",
+        "amenity": "bar",
+        "name": "Casa Ángel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2673366852,
+      "lat": 40.4827838,
+      "lon": -3.3951619,
+      "tags": {
+        "amenity": "restaurant",
+        "atm": "yes",
+        "atm:network": "Servired",
+        "name": "La Rollerie La Garena",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2673366854,
+      "lat": 40.4812722,
+      "lon": -3.3963136,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Tony Roma's",
+        "brand:wikidata": "Q2213883",
+        "brand:wikipedia": "en:Tony Roma's",
+        "contact:phone": "+34 91 889 28 14",
+        "cuisine": "barbecue",
+        "name": "Tony Roma's",
+        "source": "survey",
+        "website": "https://www.tonyromas.es/restaurantes/alcala-de-henares/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2683379907,
+      "lat": 40.4771291,
+      "lon": -3.3928053,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Foster's Hollywood",
+        "brand:wikidata": "Q5864366",
+        "brand:wikipedia": "es:Foster's Hollywood",
+        "cuisine": "american",
+        "name": "Foster's Hollywood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2779152892,
+      "lat": 40.4887897,
+      "lon": -3.3491868,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "5",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Luis de Madrona",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Sacromonte",
+        "opening_hours": "09:30-24:00",
+        "phone": "+34 918817576",
+        "smoking": "outside",
+        "website": "https://www.restaurantejcrsacromonte.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2883863404,
+      "lat": 40.4941128,
+      "lon": -3.3784327,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28806",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "email": "delmonte.gil@gmail.com",
+        "name": "Mesón Del Monte",
+        "phone": "+34 918 801 414",
+        "website": "https://www.mesondelmonte.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2883871102,
+      "lat": 40.4826082,
+      "lon": -3.3647424,
+      "tags": {
+        "addr:housenumber": "21",
+        "addr:postcode": "28801",
+        "addr:street": "Plaza de Cervantes",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Casa Bayton"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2883872001,
+      "lat": 40.482396,
+      "lon": -3.3653009,
+      "tags": {
+        "addr:street": "Calle de Ramón y Cajal",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Tapelia",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2885281174,
+      "lat": 40.4584532,
+      "lon": -3.4511953,
+      "tags": {
+        "amenity": "restaurant",
+        "disused:amenity": "kindergarten",
+        "name": "Salutary Fresh Food",
+        "old_name": "El Parque Mágico",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2987374260,
+      "lat": 40.4585631,
+      "lon": -3.4491984,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "D'Qarmen",
+        "old_name": "Soufflé Gastrobar",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3013495142,
+      "lat": 40.4731872,
+      "lon": -3.3689282,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante chino City de Oro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3086755879,
+      "lat": 40.4813561,
+      "lon": -3.3953257,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "El Tapón",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3086755880,
+      "lat": 40.4814084,
+      "lon": -3.395159,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Indalo",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3385712354,
+      "lat": 40.5124398,
+      "lon": -3.4085171,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "-50",
+        "cuisine": "regional",
+        "internet_access": "no",
+        "name": "Cafetería Restaurante El Val",
+        "smoking": "outside"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3462290893,
+      "lat": 40.4821154,
+      "lon": -3.3650702,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante Rayuela",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3475053862,
+      "lat": 40.5055113,
+      "lon": -3.3665718,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28806",
+        "addr:street": "Calle de Federico García Lorca",
+        "amenity": "restaurant",
+        "check_date": "2025-05-03",
+        "cuisine": "bufet_libre",
+        "name": "Wok Asador",
+        "opening_hours": "Mo-Su 13:15-16:30,20:15-23:30",
+        "smoking": "no",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3531519893,
+      "lat": 40.4830929,
+      "lon": -3.3638611,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Sabor Brujo",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes",
+        "wheelchair:description": "No dispone de w adaptado. Avisando al personal que puede acceder con una rampa móvil a través de la entrada del hotel."
+      }
+    },
+    {
+      "type": "node",
+      "id": 3542148710,
+      "lat": 40.4808868,
+      "lon": -3.3702874,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "La Lonja de Henares",
+        "toilets:wheelchair": "no",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3575243811,
+      "lat": 40.4843345,
+      "lon": -3.3679488,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Puro Booquet",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3611543396,
+      "lat": 40.5011195,
+      "lon": -3.3660443,
+      "tags": {
+        "addr:housenumber": "34",
+        "addr:street": "Calle José María Pereda",
+        "amenity": "pub",
+        "check_date": "2025-04-23",
+        "name": "Café Michael II",
+        "outdoor_seating": "yes",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3630159191,
+      "lat": 40.462737,
+      "lon": -3.4552045,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:street": "Plaza Grande",
+        "amenity": "restaurant",
+        "name": "Pinky's Barbacoa",
+        "phone": "+34 91 656 74 47"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3675203545,
+      "lat": 40.4837846,
+      "lon": -3.3642756,
+      "tags": {
+        "amenity": "pub",
+        "name": "La Taberna de Rusty"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3680169886,
+      "lat": 40.4809008,
+      "lon": -3.3697023,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "5",
+        "addr:postcode": "28801",
+        "addr:street": "Plaza de los Santos Niños",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Tempranillo. Restaurante Vinoteca",
+        "opening_hours": "12:00-16:00,19:00-24:00",
+        "phone": "+34 911 257 812",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3734171372,
+      "lat": 40.4888029,
+      "lon": -3.3639106,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "11",
+        "addr:postcode": "28807",
+        "addr:street": "Calle de Goya",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "El Fogón de Ricardo",
+        "opening_hours": "Mo-Fr 07:30-23:30; Sa 08:00-00:00; Su, PH off",
+        "phone": "+34 912 989 056",
+        "smoking": "outside",
+        "takeaway": "yes",
+        "website": "http://elfogondericardo.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769122861,
+      "lat": 40.4820057,
+      "lon": -3.3652508,
+      "tags": {
+        "addr:housenumber": "14",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Cerrajeros",
+        "amenity": "restaurant",
+        "name": "Noah",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769123059,
+      "lat": 40.481595,
+      "lon": -3.3644911,
+      "tags": {
+        "amenity": "pub",
+        "name": "La Oveja Negra",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769357957,
+      "lat": 40.4877031,
+      "lon": -3.3682519,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante Al-Ándalus",
+        "website": "https://www.alandalusrestaurante.es/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3770780620,
+      "lat": 40.4912865,
+      "lon": -3.3720655,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "El Norte",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3773060562,
+      "lat": 40.4921068,
+      "lon": -3.3638039,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "8",
+        "addr:postcode": "28806",
+        "addr:street": "Avenida de la Alcarria",
+        "amenity": "restaurant",
+        "name": "Restaurante Patrimonio",
+        "phone": "+34 91 8826396",
+        "toilets:wheelchair": "yes",
+        "website": "https://restaurantepatrimonio.es/",
+        "wheelchair": "yes",
+        "wheelchair:description": "Dispone a la entrada de una pronunciada rampa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3778293821,
+      "lat": 40.4721884,
+      "lon": -3.3717572,
+      "tags": {
+        "amenity": "pub",
+        "name": "Deliss"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3782287558,
+      "lat": 40.4859568,
+      "lon": -3.3690228,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante Asador O'Donnell",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3814417901,
+      "lat": 40.4827849,
+      "lon": -3.3537444,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "3",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Virgen del Val",
+        "amenity": "pub",
+        "name": "Bar Nieto",
+        "note": "También tiene acceso por Avenida Lope de Figueroa",
+        "smoking": "outside"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3814437275,
+      "lat": 40.483678,
+      "lon": -3.3520472,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "3",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida de Castilla",
+        "amenity": "pub",
+        "name": "Bar El Cordobés",
+        "name:es": "Bar El Cordobés",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3814437277,
+      "lat": 40.4835525,
+      "lon": -3.3524938,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28804",
+        "amenity": "pub",
+        "name": "Tasca de Suso"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3839161556,
+      "lat": 40.4847848,
+      "lon": -3.3475961,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "2",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida de Valladolid",
+        "amenity": "restaurant",
+        "cuisine": "regional;burger",
+        "name": "Gino",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3857121868,
+      "lat": 40.4855516,
+      "lon": -3.3476395,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28804",
+        "amenity": "pub",
+        "cuisine": "spanish",
+        "name": "Cervecería Mi Taberna"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3891026573,
+      "lat": 40.4730884,
+      "lon": -3.3691472,
+      "tags": {
+        "amenity": "bar",
+        "name": "Brass&Beer"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3908051983,
+      "lat": 40.4715782,
+      "lon": -3.3665223,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Asador Argentino Fifty Fifty"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3979449078,
+      "lat": 40.4809896,
+      "lon": -3.365692,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "9",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Santa Úrsula",
+        "amenity": "restaurant",
+        "capacity": "36",
+        "email": "info@olorysabor.com",
+        "name": "Olor y sabor selección",
+        "opening_hours": "Mo-Fr 12:30-16:30,20:30-00:00",
+        "phone": "+34 609980142",
+        "smoking": "no",
+        "source": "Guía Gastronómica de Alcalá de Henares 2016",
+        "toilets:wheelchair": "yes",
+        "website": "http://www.olorysabor.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3987063821,
+      "lat": 40.4773427,
+      "lon": -3.3604256,
+      "tags": {
+        "amenity": "bar",
+        "name": "Bar Ícaro",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4000835666,
+      "lat": 40.4862549,
+      "lon": -3.358722,
+      "tags": {
+        "amenity": "pub",
+        "name": "El Rincón de Baco",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4067296080,
+      "lat": 40.4943363,
+      "lon": -3.3586694,
+      "tags": {
+        "amenity": "bar",
+        "level": "0",
+        "name": "Lizarran",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4086898110,
+      "lat": 40.4796568,
+      "lon": -3.367306,
+      "tags": {
+        "amenity": "bar",
+        "name": "20 de abril"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4086898111,
+      "lat": 40.4795527,
+      "lon": -3.3676359,
+      "tags": {
+        "amenity": "bar",
+        "name": "Deltoya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4126640973,
+      "lat": 40.4839131,
+      "lon": -3.3454926,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "59",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Virgen del Val",
+        "amenity": "pub",
+        "name": "Bar Ramírez",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4173441494,
+      "lat": 40.4807655,
+      "lon": -3.3717558,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28801",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Restaurante Stromboli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4173441495,
+      "lat": 40.4834895,
+      "lon": -3.3653532,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "6",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "check_date": "2025-05-15",
+        "cuisine": "mexican",
+        "name": "Restaurante El Burrito",
+        "opening_hours": "Mo-Su 10:00-02:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4242010743,
+      "lat": 40.4746593,
+      "lon": -3.3654459,
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:street": "Ronda Fiscal",
+        "amenity": "restaurant",
+        "name": "Pizzeria Carlos",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4242028406,
+      "lat": 40.4408873,
+      "lon": -3.3527159,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Los Hueros",
+        "source": "survey",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4259430813,
+      "lat": 40.4718913,
+      "lon": -3.3723434,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Chado Restaurante"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4347786690,
+      "lat": 40.4819586,
+      "lon": -3.3673556,
+      "tags": {
+        "addr:housenumber": "56",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "name": "Lia Restaurant",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4387022192,
+      "lat": 40.4818707,
+      "lon": -3.3663654,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "4",
+        "addr:postcode": "28801",
+        "addr:street": "Corral de la Sinagoga",
+        "amenity": "restaurant",
+        "name": "Restaurante Macandé",
+        "phone": "+34 91 8789742",
+        "toilets:wheelchair": "yes",
+        "website": "https://macande.es/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4405569796,
+      "lat": 40.4831215,
+      "lon": -3.3675808,
+      "tags": {
+        "addr:city": "Alcalá de Henares (Madrid)",
+        "addr:housenumber": "2",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Diego de Torres",
+        "amenity": "restaurant",
+        "cuisine": "tapas",
+        "name": "La Seda",
+        "outdoor_seating": "yes",
+        "smoking": "no",
+        "takeaway": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4405772089,
+      "lat": 40.4813033,
+      "lon": -3.3689925,
+      "tags": {
+        "amenity": "pub",
+        "name": "El Gato Verde"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4410111713,
+      "lat": 40.4856135,
+      "lon": -3.363803,
+      "tags": {
+        "amenity": "bar",
+        "name": "London Bar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4417658624,
+      "lat": 40.4840878,
+      "lon": -3.3630075,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "26",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Libreros",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "drive_through": "no",
+        "name": "La Chelinda Alcalá",
+        "opening_hours": "12:30-24:00",
+        "smoking": "no",
+        "takeaway": "no",
+        "toilets:wheelchair": "yes",
+        "website": "https://lachelinda.es",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4420437893,
+      "lat": 40.509669,
+      "lon": -3.372397,
+      "tags": {
+        "amenity": "bar",
+        "name": "El Pozo Burger&Beer",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4434467040,
+      "lat": 40.5050189,
+      "lon": -3.3671908,
+      "tags": {
+        "addr:street": "Calle de Federico García Lorca",
+        "amenity": "restaurant",
+        "check_date": "2025-05-03",
+        "cuisine": "barbecue",
+        "name": "Hollywood Foster",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4436939589,
+      "lat": 40.4814411,
+      "lon": -3.3956693,
+      "tags": {
+        "amenity": "pub",
+        "name": "Mombasa",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4448349593,
+      "lat": 40.495595,
+      "lon": -3.373103,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "10",
+        "addr:postcode": "28806",
+        "addr:street": "Gerardo Diego",
+        "amenity": "restaurant",
+        "name": "Valle de Ricote",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4481275919,
+      "lat": 40.4410803,
+      "lon": -3.3531697,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ana Mari",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4549164364,
+      "lat": 40.479932,
+      "lon": -3.3700574,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Ruina"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4579879519,
+      "lat": 40.4825641,
+      "lon": -3.3652782,
+      "tags": {
+        "addr:housenumber": "3 B",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Ramón y Cajal",
+        "amenity": "restaurant",
+        "name": "La Fromagerie"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4691266889,
+      "lat": 40.4812091,
+      "lon": -3.3965121,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "13",
+        "addr:postcode": "28806",
+        "addr:street": "Avenida Juan Carlos I",
+        "amenity": "restaurant",
+        "diet:gluten_free": "only",
+        "name": "Más que bocados",
+        "phone": "+34 91 8305430",
+        "toilets:wheelchair": "no",
+        "website": "https://www.alcaravea.com/",
+        "wheelchair": "yes",
+        "wheelchair:description": "Tiene dos plantas, la baja es accesible"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4736420322,
+      "lat": 40.4815089,
+      "lon": -3.3682371,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "74",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/pg/oishii.sushi.buffet",
+        "name": "Restaurante Oishii",
+        "phone": "+34 91 1344829",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wheelchair:description": "Es un restaurante buffet de comida japonesa."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4740577833,
+      "lat": 40.481377,
+      "lon": -3.362004,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "8",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Colegios",
+        "amenity": "restaurant",
+        "name": "Restaurante Santo Tomás",
+        "phone": "+34 91 8880330",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wheelchair:description": "Es el restaurante del Parador de Alcalá, tranquilo y acogedor con un menú cuidado. Es totalmente accesible y el número de teléfono comparte la reserva con el cercano la Hostería del Estudiante."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4753606322,
+      "lat": 40.487688,
+      "lon": -3.362663,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "2",
+        "addr:postcode": "28807",
+        "addr:street": "Calle Goya",
+        "amenity": "restaurant",
+        "name": "Restaurante Goya",
+        "phone": "+34 91 8826034",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.restaurantegoya.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4768162623,
+      "lat": 40.4817972,
+      "lon": -3.3653834,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "1",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Cerrajeros",
+        "amenity": "restaurant",
+        "name": "La Terraza del Mercado",
+        "phone": "+34 91 8820987",
+        "toilets:wheelchair": "yes",
+        "website": "https://laterrazadelmercado.com/",
+        "wheelchair": "yes",
+        "wheelchair:description": "Para acceder tiene dos ascensores, el ascenso a primero se pueden ver en la foto 1, a la salida del primer ascensor a mano derecha hay un largo pasillo que no lleva al segundo ascensor que nos llevará al acceso al restaurante, se puede ver en la foto 2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4783546736,
+      "lat": 40.4838477,
+      "lon": -3.3651338,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "42",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Santiago",
+        "amenity": "restaurant",
+        "check_date": "2025-05-17",
+        "name": "La Pizzería Casera",
+        "phone": "+34 69 7665148",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.lapizzeriacasera.com/",
+        "wheelchair": "limited",
+        "wheelchair:description": "Es necesario hacer la reserva, es accesible aunque no en todas las zonas, por ejemplo, el patio no es accesible"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4808354322,
+      "lat": 40.481545,
+      "lon": -3.3669876,
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:postcode": "28801",
+        "addr:street": "Plaza de los Irlandeses",
+        "amenity": "pub",
+        "brewery": "yes",
+        "cuisine": "yes",
+        "name": "Vinoteca Esencias de Gourmet",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4810474082,
+      "lat": 40.4774859,
+      "lon": -3.3735589,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:postcode": "28802",
+        "addr:street": "Avenida de los Reyes Católicos",
+        "amenity": "pub",
+        "brewery": "yes",
+        "name": "Cervecería Extremadura"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866263683,
+      "lat": 40.4701088,
+      "lon": -3.369991,
+      "tags": {
+        "amenity": "bar",
+        "name": "Casa Arlanza"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4926620317,
+      "lat": 40.4828506,
+      "lon": -3.352483,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "11",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Virgen del Val",
+        "amenity": "bar",
+        "name": "Bar Avenida"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927018522,
+      "lat": 40.4864464,
+      "lon": -3.3503038,
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:street": "Calle de Alicante",
+        "amenity": "pub",
+        "name": "Bar Madrid 2",
+        "opening_hours": "Mo-Su 08:00-02:00",
+        "status": "closed",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927018921,
+      "lat": 40.4873041,
+      "lon": -3.3499319,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Lope de Figueroa",
+        "amenity": "pub",
+        "cuisine": "tapas",
+        "name": "Indalo Tapas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927019221,
+      "lat": 40.4866481,
+      "lon": -3.3504822,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "16",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Lope de Figueroa",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Kebab&Barbacoa",
+        "opening_hours": "Mo, We-Su 10:30-16:00",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927547645,
+      "lat": 40.4846961,
+      "lon": -3.3467037,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "4",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Zaragoza",
+        "amenity": "bar",
+        "disused:amenity": "bar",
+        "name": "Rachel's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927547646,
+      "lat": 40.4848382,
+      "lon": -3.3474071,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Zaragoza",
+        "amenity": "bar",
+        "name": "Bar Tráfico",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927547719,
+      "lat": 40.4840474,
+      "lon": -3.3443647,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "1",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Cuenca",
+        "amenity": "pub",
+        "name": "Bar Félix"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4928429023,
+      "lat": 40.4848132,
+      "lon": -3.3489519,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "4",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida de Castilla",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Restaurante Chino Jardín de Fénix",
+        "opening_hours": "Mo-Su,PH 10:00-02:00",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4928511123,
+      "lat": 40.4845729,
+      "lon": -3.3504502,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida de Castilla",
+        "amenity": "bar",
+        "name": "Bar Arribas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4928571222,
+      "lat": 40.4870663,
+      "lon": -3.3507733,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "37",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Lope de Figueroa",
+        "amenity": "pub",
+        "cuisine": "spanish",
+        "name": "Almería Marsa",
+        "outdoor_seating": "yes",
+        "smoking": "outside"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4930436622,
+      "lat": 40.4878387,
+      "lon": -3.3582314,
+      "tags": {
+        "addr:housenumber": "65",
+        "addr:postcode": "28805",
+        "addr:street": "Vía Complutense",
+        "amenity": "pub",
+        "name": "Bar La Fragua"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4930472721,
+      "lat": 40.4878627,
+      "lon": -3.3581725,
+      "tags": {
+        "addr:housenumber": "67",
+        "addr:postcode": "28805",
+        "addr:street": "Vía Complutense",
+        "amenity": "pub",
+        "name": "Bar Llamas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4932625121,
+      "lat": 40.4881678,
+      "lon": -3.3546709,
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Gil de Andrade",
+        "amenity": "pub",
+        "name": "Bar Cervantes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4936700221,
+      "lat": 40.4774725,
+      "lon": -3.3663671,
+      "tags": {
+        "addr:postcode": "28803",
+        "addr:street": "Ronda de la Pescadería",
+        "amenity": "pub",
+        "name": "La Botellita"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4938134225,
+      "lat": 40.4891289,
+      "lon": -3.3576398,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Juan de Borgoña",
+        "amenity": "pub",
+        "name": "Bar Los Buenos",
+        "name:es": "Bar Los Buenos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4938697925,
+      "lat": 40.4888063,
+      "lon": -3.3487018,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "2",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Luis de Madrona",
+        "amenity": "pub",
+        "cuisine": "tapas",
+        "name": "Villa Pinchito",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4942616824,
+      "lat": 40.4845158,
+      "lon": -3.353449,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Calle Miguel de Moncada",
+        "amenity": "bar",
+        "name": "Bar La Tertulia"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4945492330,
+      "lat": 40.4874836,
+      "lon": -3.3421699,
+      "tags": {
+        "addr:street": "Calle de León",
+        "amenity": "pub",
+        "cuisine": "spanish",
+        "mobile": "+34662061345",
+        "name": "Casa García",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4945505925,
+      "lat": 40.488806,
+      "lon": -3.3474888,
+      "tags": {
+        "addr:housenumber": "20",
+        "addr:street": "Avenida Lope de Figueroa",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Restaurante Chino Palacio de Oriente"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4945514821,
+      "lat": 40.4888631,
+      "lon": -3.346607,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Andújar",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Pizzería A La Rayuela",
+        "opening_hours": "Tu-Su,PH 19:00-23:00; Sa,Su,PH 13:00-16:00",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4946794222,
+      "lat": 40.4843051,
+      "lon": -3.3434847,
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Toledo",
+        "amenity": "restaurant",
+        "name": "La Ñora",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4950720224,
+      "lat": 40.4860712,
+      "lon": -3.3561333,
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:postcode": "28805",
+        "addr:street": "Avenida Don Juan de Austria",
+        "amenity": "pub",
+        "name": "Bar Austria"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4950763436,
+      "lat": 40.4844196,
+      "lon": -3.35401,
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:street": "Calle de Juan de Soto",
+        "amenity": "bar",
+        "name": "Bar Marisquería Casa Pepe",
+        "name:es": "Bar Marisquería Casa Pepe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4956536525,
+      "lat": 40.4819376,
+      "lon": -3.3568458,
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:postcode": "28804",
+        "addr:street": "Paseo del Val",
+        "amenity": "bar",
+        "name": "Encinas Rock Pub"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4956545632,
+      "lat": 40.4834238,
+      "lon": -3.3572835,
+      "tags": {
+        "addr:housenumber": "22",
+        "addr:postcode": "28804",
+        "addr:street": "Paseo de la Alameda",
+        "amenity": "pub",
+        "name": "La Taberna de Antonio",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4958233626,
+      "lat": 40.48711,
+      "lon": -3.3513424,
+      "tags": {
+        "addr:housenumber": "30",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Don Juan de Austria",
+        "amenity": "pub",
+        "name": "Tagomao"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4958234126,
+      "lat": 40.4871298,
+      "lon": -3.3511468,
+      "tags": {
+        "addr:housenumber": "32",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Don Juan de Austria",
+        "amenity": "pub",
+        "name": "Bar Alcarreño"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4960124122,
+      "lat": 40.4883211,
+      "lon": -3.3535127,
+      "tags": {
+        "addr:housenumber": "14",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "pub",
+        "name": "Cervecería El Barrio"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4960124222,
+      "lat": 40.4882141,
+      "lon": -3.3534298,
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "restaurant",
+        "name": "Restaurante Saudade"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4960124223,
+      "lat": 40.4881571,
+      "lon": -3.3533828,
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "bar",
+        "name": "La Tabernita Tupamaro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961528523,
+      "lat": 40.488463,
+      "lon": -3.354897,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Calle Gil de Andrade",
+        "amenity": "pub",
+        "name": "La Gaviota Tapería"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961528524,
+      "lat": 40.4877919,
+      "lon": -3.3542482,
+      "tags": {
+        "amenity": "pub",
+        "name": "Cervecería La Susana",
+        "name:es": "Cervecería La Susana"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961543522,
+      "lat": 40.4883079,
+      "lon": -3.353907,
+      "tags": {
+        "addr:housenumber": "19",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "pub",
+        "name": "Bar Jabalí"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961543524,
+      "lat": 40.488772,
+      "lon": -3.3542638,
+      "tags": {
+        "addr:housenumber": "25",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "pub",
+        "name": "Mesón Castellano"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961543525,
+      "lat": 40.4876291,
+      "lon": -3.3546613,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:postcode": "28804",
+        "addr:street": "Calle Gil de Andrade",
+        "amenity": "pub",
+        "name": "Bar Yllan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961543621,
+      "lat": 40.4881834,
+      "lon": -3.3538147,
+      "tags": {
+        "addr:housenumber": "17",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "pub",
+        "name": "Bar J.L."
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961543921,
+      "lat": 40.4884372,
+      "lon": -3.3539991,
+      "tags": {
+        "addr:housenumber": "21",
+        "addr:postcode": "28804",
+        "addr:street": "Calle de La Coruña",
+        "amenity": "pub",
+        "name": "Bar Bodega Soto"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961574522,
+      "lat": 40.4871474,
+      "lon": -3.3558466,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Diego de Urbina",
+        "amenity": "pub",
+        "name": "Bar Casa Juanjo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4961574525,
+      "lat": 40.4865061,
+      "lon": -3.3543141,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Don Juan de Austria",
+        "amenity": "pub",
+        "name": "Bar Viena"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4968898006,
+      "lat": 40.4919189,
+      "lon": -3.3622458,
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Serracines",
+        "amenity": "bar",
+        "name": "Bar El Refugio"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4971113721,
+      "lat": 40.4798242,
+      "lon": -3.3679173,
+      "tags": {
+        "addr:street": "Calle del Empecinado",
+        "amenity": "restaurant",
+        "diet:vegan": "only",
+        "diet:vegetarian": "yes",
+        "name": "Restaurante La Huella",
+        "opening_hours": "Tu-Su 13:00-16:00,20:00-23:30; Mo off",
+        "website": "http://urbanospecialtycoffe.es",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4972716421,
+      "lat": 40.4924564,
+      "lon": -3.362887,
+      "tags": {
+        "addr:housenumber": "9",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Carabaña",
+        "amenity": "pub",
+        "name": "Sumus",
+        "old_name": "Cervecería Milenium",
+        "outdoor_seating": "yes",
+        "smoking": "outside"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4977663624,
+      "lat": 40.4840862,
+      "lon": -3.3513697,
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:street": "Avenida de Castilla",
+        "amenity": "bar",
+        "name": "Bar Los Arcos",
+        "name:es": "Bar Los Arcos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4979276622,
+      "lat": 40.510162,
+      "lon": -3.3534701,
+      "tags": {
+        "addr:street": "Calle de Juan Ramón Jiménez",
+        "amenity": "bar",
+        "name": "La Gola",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4985569034,
+      "lat": 40.4816605,
+      "lon": -3.3676398,
+      "tags": {
+        "addr:housenumber": "75",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "cuisine": "french",
+        "name": "Restaurante Panam",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4986931695,
+      "lat": 40.4841649,
+      "lon": -3.3438562,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Calle Cuenca",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Restaurante El Mirador de los Tupamaro",
+        "opening_hours": "Mo-Su,PH 13:00-03:00",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4986931696,
+      "lat": 40.4841284,
+      "lon": -3.3439807,
+      "tags": {
+        "addr:postcode": "28804",
+        "addr:street": "Calle Cuenca",
+        "amenity": "restaurant",
+        "cuisine": "spanish;seafood",
+        "name": "Restaurante Sacromonte II"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4991789921,
+      "lat": 40.4772801,
+      "lon": -3.3713857,
+      "tags": {
+        "addr:housenumber": "2A",
+        "addr:street": "Calle de la Era Honda",
+        "amenity": "pub",
+        "name": "Bar Bodega Ortiz",
+        "name:es": "Bar Bodega Ortiz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4991790121,
+      "lat": 40.4772736,
+      "lon": -3.3712584,
+      "tags": {
+        "addr:housenumber": "2A",
+        "addr:street": "Calle de la Era Honda",
+        "amenity": "pub",
+        "name": "Mesón Los Reales",
+        "name:es": "Mesón Los Reales"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4993434371,
+      "lat": 40.4798341,
+      "lon": -3.363271,
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Francisco Díaz",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Restaurante Sexto Sentido",
+        "opening_hours": "Mo-Su 13:00-16:30,20:30-23:30",
+        "outdoor_seating": "yes",
+        "phone": "+34 91 882 29 32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5169549524,
+      "lat": 40.4723133,
+      "lon": -3.3749091,
+      "tags": {
+        "amenity": "bar",
+        "name": "Los Jardines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5169552276,
+      "lat": 40.4722178,
+      "lon": -3.372397,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Travesía"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5211217500,
+      "lat": 40.4805991,
+      "lon": -3.3696655,
+      "tags": {
+        "amenity": "bar",
+        "name": "TDK",
+        "source": "survey",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5211217501,
+      "lat": 40.480461,
+      "lon": -3.369602,
+      "tags": {
+        "amenity": "pub",
+        "name": "La Gitana Loca",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5215119775,
+      "lat": 40.4557866,
+      "lon": -3.4518848,
+      "tags": {
+        "amenity": "bar",
+        "name": "Los Cubos",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5266062162,
+      "lat": 40.5486479,
+      "lon": -3.3785073,
+      "tags": {
+        "addr:city": "Camarma de Esteruelas",
+        "addr:housenumber": "18",
+        "addr:street": "Calle Soledad",
+        "amenity": "restaurant",
+        "capacity": "30",
+        "name": "Restaurante Café Central"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5308488522,
+      "lat": 40.4798906,
+      "lon": -3.3633185,
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Francisco Díaz",
+        "amenity": "restaurant",
+        "name": "Plademunt",
+        "opening_hours": "Tu-Su 13:00-16:00,20:30-23:30",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5364797744,
+      "lat": 40.4829563,
+      "lon": -3.3655053,
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "brand": "Lizarrán",
+        "brand:wikidata": "Q1866620",
+        "cuisine": "spanish",
+        "name": "Lizarrán",
+        "source": "survey",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5376846076,
+      "lat": 40.4965236,
+      "lon": -3.3744695,
+      "tags": {
+        "amenity": "restaurant",
+        "contact:phone": "+34 918 77 87 68",
+        "cuisine": "japanese",
+        "name": "Go! Sushing",
+        "opening_hours": "Mo-Su 12:30-16:30, 20:00-00:00",
+        "source": "survey",
+        "website": "https://www.gosushing.com/restaurantes-japoneses-gosushing/restaurante-japones-alcala-henares-17083/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5376846245,
+      "lat": 40.4964911,
+      "lon": -3.3751028,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "2",
+        "addr:postcode": "28806",
+        "addr:street": "Glorieta de Vicente Aleixandre",
+        "amenity": "restaurant",
+        "name": "A Toda Brasa",
+        "outdoor_seating": "yes",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5376846247,
+      "lat": 40.4961281,
+      "lon": -3.3752918,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "Jade",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5384543167,
+      "lat": 40.4609906,
+      "lon": -3.4398738,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "Wang",
+        "opening_hours": "Mo-Su 12:30-16:30, 20:00-23:30",
+        "phone": "+34 910 337 100",
+        "source": "survey",
+        "website": "https://www.asiaticowang.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5468322090,
+      "lat": 40.4764256,
+      "lon": -3.367937,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "2",
+        "addr:postcode": "28803",
+        "addr:street": "Calle de los Batanes",
+        "amenity": "bar",
+        "brewery": "various",
+        "name": "Bar Pastrana",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5519094222,
+      "lat": 40.4800048,
+      "lon": -3.3624092,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "spanish;fine_dining;deli",
+        "name": "Martilota",
+        "phone": "+34 910138975"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5661370917,
+      "lat": 40.4624521,
+      "lon": -3.4370473,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Txakoli & Grill",
+        "source": "survey",
+        "website": "https://www.eltenedor.es/restaurante/txacoli-grill/337527"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6010496086,
+      "lat": 40.5102269,
+      "lon": -3.3571667,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Gracias padre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6117163325,
+      "lat": 40.4829168,
+      "lon": -3.3634985,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "La Cátedra",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6242929141,
+      "lat": 40.4624435,
+      "lon": -3.4372432,
+      "tags": {
+        "amenity": "restaurant",
+        "contact:email": "reservas@ilgondolino.es",
+        "contact:phone": "+34 911 73 21 89",
+        "cuisine": "italian",
+        "name": "Il Gondolino",
+        "opening_hours": "Mo-Tu off; We 12:00-17:00, 19:30-23:00; Th 12:00-17:00, 19:30-22:30; Fr-Sa 12:00-17:00, 19:30-24:00; Su 12:00-17:00",
+        "source": "survey",
+        "website": "https://ilgondolino.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010787,
+      "lat": 40.4944997,
+      "lon": -3.3590348,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "La Tagliatella",
+        "brand:wikidata": "Q113426257",
+        "cuisine": "italian",
+        "level": "1",
+        "name": "La Tagliatella",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010808,
+      "lat": 40.4944493,
+      "lon": -3.3589033,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "100 Montaditos",
+        "brand:wikidata": "Q8355805",
+        "brand:wikipedia": "en:Cervecería 100 Montaditos",
+        "cuisine": "sandwich",
+        "level": "1",
+        "name": "100 Montaditos",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010809,
+      "lat": 40.4944829,
+      "lon": -3.3589906,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "level": "1",
+        "name": "Papizza",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010810,
+      "lat": 40.4945221,
+      "lon": -3.3590895,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "steak_house",
+        "level": "1",
+        "name": "Ribs Steak House",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010812,
+      "lat": 40.4945629,
+      "lon": -3.3585972,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "level": "1",
+        "name": "Muerde la Pasta",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010813,
+      "lat": 40.4945869,
+      "lon": -3.3586634,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "level": "1",
+        "name": "The Good Burger",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6332010814,
+      "lat": 40.4945941,
+      "lon": -3.3587897,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Vips",
+        "brand:wikidata": "Q66087862",
+        "cuisine": "international",
+        "level": "1",
+        "name": "VIPS",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6334092687,
+      "lat": 40.481885,
+      "lon": -3.3951604,
+      "tags": {
+        "amenity": "restaurant",
+        "contact:email": "gerencia@marisqueriasfisterra.es",
+        "contact:phone": "+34 918 02 53 32",
+        "cuisine": "seafood",
+        "name": "Faro de Fisterra",
+        "source": "survey",
+        "website": "https://marisqueriasfisterra.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6356911569,
+      "lat": 40.4947463,
+      "lon": -3.396901,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "La Eskina",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6415170991,
+      "lat": 40.4817149,
+      "lon": -3.3675392,
+      "tags": {
+        "addr:housenumber": "73",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "name": "Lucrecia"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6446164061,
+      "lat": 40.4642398,
+      "lon": -3.4483117,
+      "tags": {
+        "amenity": "pub",
+        "name": "Bar Ca Fermín"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6644715890,
+      "lat": 40.4828857,
+      "lon": -3.3652815,
+      "tags": {
+        "addr:housenumber": "5",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "La Española"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6644716741,
+      "lat": 40.4824291,
+      "lon": -3.3664698,
+      "tags": {
+        "addr:housenumber": "40",
+        "addr:postcode": "28801",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "cuisine": "spanish;tapas",
+        "name": "Nubium",
+        "phone": "+34 91 878 90 40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6681491998,
+      "lat": 40.4799679,
+      "lon": -3.3730469,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Dulce Harley"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6681498561,
+      "lat": 40.4818472,
+      "lon": -3.3666004,
+      "tags": {
+        "amenity": "bar",
+        "name": "Whelans Irish Pub"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6800293618,
+      "lat": 40.485963,
+      "lon": -3.3610248,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "100 Montaditos",
+        "brand:wikidata": "Q8355805",
+        "brand:wikipedia": "en:Cervecería 100 Montaditos",
+        "cuisine": "sandwich",
+        "name": "100 Montaditos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6886928915,
+      "lat": 40.4824509,
+      "lon": -3.3652033,
+      "tags": {
+        "amenity": "pub",
+        "cuisine": "spanish;omelette;tapas",
+        "name": "Taberna 7",
+        "opening_hours": "Tu-Th 13:00-24:00, Fr 13:00-01:00, Sa 12:00-01:00, Su 12:00-17:00, Mo 13:00-17:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7005872285,
+      "lat": 40.4749193,
+      "lon": -3.3848205,
+      "tags": {
+        "amenity": "bar",
+        "name": "Luque"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7050441082,
+      "lat": 40.481615,
+      "lon": -3.3963317,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "diet:gluten_free": "yes",
+        "name": "Mild & Limon",
+        "old_name": "Más Que Bocados",
+        "source": "survey",
+        "website": "https://www.thefork.es/restaurante/mild-limon-la-garena-r833424"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7079172967,
+      "lat": 40.5062309,
+      "lon": -3.3326654,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28805",
+        "addr:street": "Calle de Don Juan Tenorio",
+        "amenity": "restaurant",
+        "brand": "Pomodoro",
+        "brand:website": "https://pomodoro.es",
+        "brand:wikidata": "Q115475288",
+        "cuisine": "italian;pasta;pizza",
+        "name": "Pomodoro",
+        "nohousenumber": "yes",
+        "phone": "+34 918 98 54 01"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7084612670,
+      "lat": 40.4838197,
+      "lon": -3.3639098,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Libreros",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Boscos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085940255,
+      "lat": 40.4839958,
+      "lon": -3.3631919,
+      "tags": {
+        "addr:housenumber": "24",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Libreros",
+        "amenity": "pub",
+        "kitchen": "yes",
+        "name": "La Bistró Cervantina",
+        "opening_hours": "Mo-Su 09:30-16:00,19:30-00:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086074453,
+      "lat": 40.4872214,
+      "lon": -3.361672,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante Castillo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7182675862,
+      "lat": 40.4962323,
+      "lon": -3.3742606,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "La Espadaña",
+        "opening_hours": "Mo off",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7829470592,
+      "lat": 40.4584777,
+      "lon": -3.449572,
+      "tags": {
+        "amenity": "restaurant",
+        "contact:instagram": "https://www.instagram.com/restaurante_hermanas_querosu/",
+        "name": "Hermanas Querosu",
+        "old_name": "El Trompezón",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8137735752,
+      "lat": 40.4842254,
+      "lon": -3.3594026,
+      "tags": {
+        "amenity": "bar",
+        "name": "El Patio de mi Casa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8677383918,
+      "lat": 40.4601703,
+      "lon": -3.4396168,
+      "tags": {
+        "addr:housenumber": "17",
+        "addr:street": "Paseo de la Democracia",
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "email": "info@lademoburger.com",
+        "name": "La Demo",
+        "old_name": "Vinisimuss Bar",
+        "opening_hours": "Mo off; Tu-Th 19:30-23:00; Fr 13:00-16:30, 19:30-24:00; Sa 12:30-16:30, 19:30-24:00; Su 12:30-16:30, 19:30-23:30",
+        "phone": "+34 912 984 497",
+        "source": "survey",
+        "website": "https://www.lademoburger.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8677383940,
+      "lat": 40.4616195,
+      "lon": -3.4396202,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Brassarte",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8823745191,
+      "lat": 40.4866235,
+      "lon": -3.3510699,
+      "tags": {
+        "amenity": "pub",
+        "name": "Gigante"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8829677433,
+      "lat": 40.4935775,
+      "lon": -3.3264857,
+      "tags": {
+        "amenity": "restaurant",
+        "email": "info@lavegadelhenares.com",
+        "mobile": "+34 630 852 996",
+        "name": "La Vega del Henares",
+        "phone": "+34 914 473 772",
+        "source": "survey",
+        "website": "https://www.lavegadelhenares.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8829742422,
+      "lat": 40.4555547,
+      "lon": -3.4478018,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:street": "Calle de Juan Gris",
+        "amenity": "restaurant",
+        "name": "El Fogón de mi Abuela",
+        "opening_hours": "Mo 09:30-17:00; Tu off; We-Th 09:30-17:00; Fr 09:30-23:00; Sa-Su 10:00-23:00",
+        "phone": "+34 918 66 40 03",
+        "source": "survey",
+        "takeaway": "yes",
+        "website": "https://elfogondemiabuela.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8956082885,
+      "lat": 40.4861284,
+      "lon": -3.3606682,
+      "tags": {
+        "addr:housenumber": "3",
+        "addr:street": "Av. Guadalajara",
+        "amenity": "restaurant",
+        "cuisine": "italian;pizza",
+        "name": "Pizzeria La Nacional",
+        "opening_hours": "Mo-Th 13:00-16:30, 19:00-23:00; Fr-Su 13:00-23:00",
+        "phone": "+34 634 71 58 21",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9183971178,
+      "lat": 40.4963295,
+      "lon": -3.3866054,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Restaurante Casa Alcala",
+        "phone": "+34 918 816 016",
+        "website": "https://www.restaurantacasa.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9350416505,
+      "lat": 40.4714409,
+      "lon": -3.4436355,
+      "tags": {
+        "amenity": "restaurant",
+        "email": "oasiz@casacarmenrestaurant.com",
+        "name": "Casa Carmen",
+        "opening_hours": "Mo-Su 13:00-16:30, 19:30-23:30",
+        "phone": "+34 91 377 60 19",
+        "source": "survey",
+        "website": "https://casacarmenrestaurant.com/restaurantes/casa-carmen-oasiz/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9350416506,
+      "lat": 40.4712723,
+      "lon": -3.4443885,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Tony Roma's",
+        "brand:wikidata": "Q2213883",
+        "cuisine": "barbecue",
+        "name": "Tony Roma's",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9350656027,
+      "lat": 40.4723314,
+      "lon": -3.443283,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "100 Montaditos",
+        "brand:wikidata": "Q8355805",
+        "cuisine": "sandwich",
+        "name": "100 Montaditos",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9363828567,
+      "lat": 40.4618209,
+      "lon": -3.439044,
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:street": "Calle de Juan Bautista Monegro",
+        "addr:unit": "1-2",
+        "amenity": "restaurant",
+        "name": "Manhattan",
+        "phone": "+34 91 675 99 30",
+        "source": "survey",
+        "website": "https://www.manhattantorrejon.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9370634232,
+      "lat": 40.4825797,
+      "lon": -3.3652932,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "The Urban Pizza"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9385807511,
+      "lat": 40.4710092,
+      "lon": -3.4456928,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Txakoli Grill",
+        "phone": "+34 681 955 828",
+        "source": "survey",
+        "website": "https://txakoligrill.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9476390138,
+      "lat": 40.4830037,
+      "lon": -3.36777,
+      "tags": {
+        "addr:street": "Calle Santiago, 15",
+        "amenity": "restaurant",
+        "name": "El Comienzo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9747032541,
+      "lat": 40.4713084,
+      "lon": -3.4436737,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Amazonia Asador",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9747032542,
+      "lat": 40.4712808,
+      "lon": -3.443939,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Chicken & Pasta",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9747032544,
+      "lat": 40.4706647,
+      "lon": -3.4457913,
+      "tags": {
+        "amenity": "bar",
+        "name": "El Edén Baobad",
+        "website": "https://oasizmadrid.com/restauracion/el-eden-baobad"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10013365767,
+      "lat": 40.4722616,
+      "lon": -3.4431745,
+      "tags": {
+        "amenity": "pub",
+        "brand": "MásQMenos",
+        "brand:wikidata": "Q98504930",
+        "cuisine": "tapas",
+        "name": "MásQmenos",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10013365789,
+      "lat": 40.4708644,
+      "lon": -3.4451392,
+      "tags": {
+        "amenity": "pub",
+        "name": "Moreira Beach Oasiz",
+        "opening_hours": "Mo-Su 09:00-06:00",
+        "phone": "+34 640 81 61 11",
+        "source": "survey",
+        "website": "https://moreirabeach.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10200267017,
+      "lat": 40.4845831,
+      "lon": -3.3620764,
+      "tags": {
+        "amenity": "bar",
+        "name": "La cueva de Anton"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10761816201,
+      "lat": 40.462291,
+      "lon": -3.4406247,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:street": "Paseo de la Democracia",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "Go Sushing Torrejón de Ardoz",
+        "opening_hours": "Mo off; Tu-Su 12:30-16:00, 20:00-23:15",
+        "phone": "+34 913 91 65 05",
+        "source": "survey",
+        "website": "https://www.gosushing.com/restaurantes-japoneses-gosushing/restaurante-japones-torrejon-41083/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10761816202,
+      "lat": 40.4622654,
+      "lon": -3.4406083,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:street": "Paseo de la Democracia",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "Dragon Kitchen",
+        "opening_hours": "Mo-Su 12:30-16:30, 20:00-23:30",
+        "phone": "+34 91 391 65 06",
+        "source": "survey",
+        "website": "https://www.dragonkitchen.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10763978373,
+      "lat": 40.4715357,
+      "lon": -3.4450427,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "El Kiosko",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10769477050,
+      "lat": 40.4852694,
+      "lon": -3.3651865,
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:street": "Calle del Ángel",
+        "amenity": "restaurant",
+        "check_date": "2025-05-11",
+        "cuisine": "ramen",
+        "name": "Ra-men Kagura Alcalá",
+        "opening_hours": "13:00-16:00, 20:30-23:30",
+        "phone": "+34 91 881 77 52",
+        "source": "survey",
+        "website": "https://www.ramenkagura.com/es/alcala-henares/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11089366645,
+      "lat": 40.4429444,
+      "lon": -3.3618108,
+      "tags": {
+        "addr:city": "Villalbilla",
+        "addr:housenumber": "8",
+        "addr:postcode": "28810",
+        "addr:street": "Avenida de Isabela Bragança",
+        "amenity": "restaurant",
+        "cuisine": "spanish;argentinian",
+        "name": "Bar Sancho",
+        "opening_hours": "Mo-Fr 08:00-16:00,20:00-24:00; Sa 09:00-16:00,20:00-24:00; Su 09:00-16:00",
+        "phone": "+34 617 10 67 27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11090489264,
+      "lat": 40.4414224,
+      "lon": -3.3603086,
+      "tags": {
+        "addr:city": "Villalbilla",
+        "addr:housenumber": "1",
+        "addr:postcode": "28810",
+        "addr:street": "Avenida de la Isabela de Braganza",
+        "amenity": "pub",
+        "name": "Donde Jose",
+        "phone": "+34 629023867"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11197956978,
+      "lat": 40.4829689,
+      "lon": -3.3553697,
+      "tags": {
+        "amenity": "pub",
+        "name": "Bar Mama Juana"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11197956980,
+      "lat": 40.4816794,
+      "lon": -3.354173,
+      "tags": {
+        "amenity": "pub",
+        "name": "Terraza Kiosko El Parke"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11248712831,
+      "lat": 40.4854157,
+      "lon": -3.3595491,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Gastronomía de China-Xian",
+        "website": "https://gastronomia-de-china-xian.business.site/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11248712832,
+      "lat": 40.4810961,
+      "lon": -3.369422,
+      "tags": {
+        "amenity": "pub",
+        "name": "La Tomasa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11248712833,
+      "lat": 40.4810259,
+      "lon": -3.3686332,
+      "tags": {
+        "amenity": "pub",
+        "name": "Vinoteca Garnacha"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11445432077,
+      "lat": 40.475621,
+      "lon": -3.3745979,
+      "tags": {
+        "amenity": "pub",
+        "name": "Bar La Barca"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11445432078,
+      "lat": 40.4766479,
+      "lon": -3.3744586,
+      "tags": {
+        "amenity": "pub",
+        "name": "Donde Diego"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11445432081,
+      "lat": 40.4766872,
+      "lon": -3.3743989,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Kebab Parsa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11455536669,
+      "lat": 40.4844735,
+      "lon": -3.3648953,
+      "tags": {
+        "addr:housenumber": "15",
+        "addr:street": "Calle del Tinte",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Bresca",
+        "opening_hours": "Su-Th 13:00-00:00; Fr-Sa 13:00-01:00",
+        "phone": "+34912795783",
+        "website": "https://bresca.es/restaurante-bresca-alcala-de-henares/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11704260970,
+      "lat": 40.4827113,
+      "lon": -3.3656438,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "italian_pizza",
+        "name": "Pizzería Bella Napoli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11704262169,
+      "lat": 40.4828375,
+      "lon": -3.3656594,
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "Calle Mayor",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Palki"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11771057737,
+      "lat": 40.4580895,
+      "lon": -3.4512499,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:street": "Avenida de la Unión Europea",
+        "amenity": "restaurant",
+        "name": "Vrava",
+        "old_name": "Sweet Delivery",
+        "opening_hours": "Mo-Tu off; We-Su 12:30-00:30",
+        "source": "survey",
+        "website": "https://lavrava.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11872331678,
+      "lat": 40.5506067,
+      "lon": -3.3744178,
+      "tags": {
+        "addr:city": "Camarma de Esteruelas",
+        "addr:housenumber": "5",
+        "addr:postcode": "28816",
+        "addr:street": "Calle Alfareros",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "La Peralera",
+        "opening_hours": "Tu-Su 11:30-01:00",
+        "phone": "+34919297212",
+        "website": "https://www.laperalera.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12160231222,
+      "lat": 40.4879534,
+      "lon": -3.3600681,
+      "tags": {
+        "amenity": "bar",
+        "name": "La cartujana",
+        "opening_hours": "Mo-Fr 07:30-01:30, Sa,Su 09:30-01:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12160245103,
+      "lat": 40.4865757,
+      "lon": -3.3589191,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Mesabe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196646197,
+      "lat": 40.4969404,
+      "lon": -3.3640753,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "7",
+        "addr:postcode": "28806",
+        "addr:street": "Calle José María Pereda",
+        "addr:unit": "local 10",
+        "amenity": "restaurant",
+        "name": "Guxtos",
+        "opening_hours": "Tu-Su 12:30-16:00,20:00-00:00",
+        "outdoor_seating": "yes",
+        "phone": "+34643445210",
+        "website": "https://www.restaurante-guxtos.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196683771,
+      "lat": 40.479349,
+      "lon": -3.3709126,
+      "tags": {
+        "addr:housenumber": "1;3",
+        "addr:street": "Calle de Postigo",
+        "amenity": "restaurant",
+        "email": "backstagealcala@hotmail.com",
+        "name": "Backstage Rock Restaurant",
+        "phone": "+34919212588",
+        "website": "http://www.starwayrockrestaurant.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12202717089,
+      "lat": 40.4957816,
+      "lon": -3.3752462,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "22",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Dámaso Alonso",
+        "amenity": "bar",
+        "name": "Bar Juanjo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12202786717,
+      "lat": 40.4974766,
+      "lon": -3.3741774,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "1",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Dulce María Loynaz",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "El Rincón de Marco",
+        "phone": "+34919475059"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12202811518,
+      "lat": 40.4969175,
+      "lon": -3.3751574,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "1",
+        "addr:postcode": "28806",
+        "addr:street": "Glorieta de Vicente Aleixandre",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Restaurante Unión",
+        "phone": "+34918880556",
+        "website": "https://restauranteunion.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12778874868,
+      "lat": 40.4976812,
+      "lon": -3.3643571,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-04-23",
+        "name": "Patagonia",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12778914862,
+      "lat": 40.4968762,
+      "lon": -3.3633009,
+      "tags": {
+        "amenity": "bar",
+        "check_date": "2025-04-23",
+        "name": "María Maria",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12778935316,
+      "lat": 40.4976875,
+      "lon": -3.3638631,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-04-23",
+        "cuisine": "chinese",
+        "name": "Pekin",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12783775686,
+      "lat": 40.5462129,
+      "lon": -3.3275815,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Watami sushi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12783775687,
+      "lat": 40.5460843,
+      "lon": -3.3274982,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Cafetería La abuela"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12843607901,
+      "lat": 40.4819854,
+      "lon": -3.3660398,
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:street": "Calle de Carmen Calzado",
+        "amenity": "restaurant",
+        "cuisine": "indian",
+        "name": "Taj Mahal Blue",
+        "opening_hours": "Mo-Su 12:30-16:30, 20:00-23:30",
+        "phone": "+34 680 978 929",
+        "website": "http://tajmahalblue.es"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13176973076,
+      "lat": 40.471365,
+      "lon": -3.4430326,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "sushi",
+        "name": "SushiTokyo",
+        "opening_hours": "12:30-17:00,20:00-24:00",
+        "source": "survey",
+        "website": "https://oasizmadrid.com/restauracion/sushitokyo/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13421282402,
+      "lat": 40.4813417,
+      "lon": -3.3787076,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:postcode": "28806",
+        "addr:street": "Calle de Rusia",
+        "amenity": "restaurant",
+        "mobile": "+34682889002",
+        "name": "Gastrobar la Fábrica",
+        "website": "https://gastrobarlafabrica.com/",
+        "website:menu": "https://gastrobarlafabrica.com/carta/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13424432170,
+      "lat": 40.4785317,
+      "lon": -3.3717114,
+      "tags": {
+        "addr:housenumber": "3",
+        "addr:street": "Paseo de los Curas",
+        "amenity": "restaurant",
+        "contact:email": "caikosmokehouse@gmail.com",
+        "contact:mobile": "+34 644 62 39 65",
+        "contact:phone": "+34 914 95 34 20",
+        "name": "Caiko Smokehouse",
+        "opening_hours": "Mo 12:00-16:30; Tu off; We, Th, Su 12:00-23:00; Fr, Sa 12:00-23:30",
+        "source": "survey",
+        "website": "https://caiko.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13424453707,
+      "lat": 40.479233,
+      "lon": -3.373861,
+      "tags": {
+        "amenity": "bar",
+        "name": "Las Fronteras",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13424453708,
+      "lat": 40.4798054,
+      "lon": -3.3741302,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Mesón Las Migas",
+        "source": "survey"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13424453788,
+      "lat": 40.4807381,
+      "lon": -3.3730607,
+      "tags": {
+        "amenity": "bar",
+        "name": "La Posada del Diablo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13426285401,
+      "lat": 40.4815197,
+      "lon": -3.3669699,
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:postcode": "28801",
+        "addr:street": "Plaza de los Irlandeses",
+        "amenity": "restaurant",
+        "cuisine": "mediterranean;spanish",
+        "email": "talanisrestaurante@gmail.com",
+        "level": "0",
+        "name": "Talanis",
+        "opening_hours": "Th-Mo 12:30-00:00; Tu 12:30-16:30",
+        "self_service": "no",
+        "website": "https://talanisrestaurante.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13463123797,
+      "lat": 40.4740816,
+      "lon": -3.3778316,
+      "tags": {
+        "amenity": "pub",
+        "name": "Mi casa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13609413601,
+      "lat": 40.4806527,
+      "lon": -3.3715976,
+      "tags": {
+        "addr:street": "Calle del Cardenal Cisneros",
+        "amenity": "restaurant",
+        "check_date": "2026-04-09",
+        "cuisine": "greek",
+        "name": "Acrópolis",
+        "phone": "+34 919 12 05 05",
+        "website": "https://acropolisgreektaberna.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13644735779,
+      "lat": 40.4820013,
+      "lon": -3.3654159,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Tierra",
+        "opening_hours": "Fr-Sa 12:00-00:30; Mo-We 17:00-23:30; Th,Su 12:00-23:30",
+        "phone": "+34 910 05 47 71",
+        "website": "https://www.tierraburritos.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13918361703,
+      "lat": 40.4815501,
+      "lon": -3.3965275,
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:street": "Avenida de Juan Carlos I",
+        "addr:unit": "35",
+        "amenity": "restaurant",
+        "contact:email": "opulpinoalcala@restauranteopulpino.es",
+        "contact:phone": "+34 910 26 45 16",
+        "cuisine": "galician",
+        "name": "O Pulpiño",
+        "source": "survey",
+        "website": "https://restauranteopulpino.es/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13979811516,
+      "lat": 40.4818162,
+      "lon": -3.3671465,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Sabora Pizza",
+        "opening_hours": "Su-We 12:00-24:00, Th 12:00-00:30, Fr,Sa 12:00-01:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14104905301,
+      "lat": 40.4898176,
+      "lon": -3.3775412,
+      "tags": {
+        "addr:postcode": "28806",
+        "addr:street": "Antonio Cabezón",
+        "amenity": "bar",
+        "cuisine": "spanish",
+        "internet_access": "wlan",
+        "name": "Bar 2000",
+        "opening_hours": "Tu-Su 08:00-00:00",
+        "phone": "+34 912 80 96 61",
+        "website": "http://bar2000.es",
+        "website:menu": "http://bar2000.es"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14112457101,
+      "lat": 40.4900223,
+      "lon": -3.3764154,
+      "tags": {
+        "addr:postcode": "28806",
+        "addr:street": "Antonio Cabezón",
+        "amenity": "restaurant",
+        "contact:facebook": "EMPANADASFINA22",
+        "name": "El Mesón Cordobés - Empanadas Fina",
+        "opening_hours": "Mo-Su 09:00-23:00",
+        "phone": "+34691603996"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14137174947,
+      "lat": 40.4742023,
+      "lon": -3.3979918,
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "17",
+        "addr:street": "Avenida de Madrid",
+        "amenity": "restaurant",
+        "contact:instagram": "https://www.instagram.com/cafeteria_abadia/",
+        "cuisine": "regional",
+        "mapillary": "922163807618497",
+        "name": "Restaurante La Abadía II",
+        "phone": "+34 918787317"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14157493501,
+      "lat": 40.4838836,
+      "lon": -3.3650298,
+      "tags": {
+        "addr:housenumber": "42",
+        "addr:postcode": "28801",
+        "addr:street": "Calle de Santiago",
+        "amenity": "restaurant",
+        "check_date": "2026-09-06",
+        "cuisine": "burger;sandwich",
+        "diet:vegetarian": "yes",
+        "email": "starwayalcala@hotmail.com",
+        "level": "0",
+        "name": "Starway",
+        "phone": "+34 91 169 87 39",
+        "website": "https://www.starwayrockrestaurant.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14263620312,
+      "lat": 40.4836382,
+      "lon": -3.3634993,
+      "tags": {
+        "amenity": "pub",
+        "name": "La Pinta"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14296881901,
+      "lat": 40.4861287,
+      "lon": -3.3662621,
+      "tags": {
+        "addr:housenumber": "7",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Talamanca",
+        "amenity": "restaurant",
+        "check_date": "2026-10-18",
+        "check_date:opening_hours": "2026-10-18",
+        "cuisine": "mexican",
+        "name": "Mild & Limón 3",
+        "name:es": "Mild & Limón 3",
+        "opening_hours": "Mo-Th 13:00-16:30, 19:00-23:00; Fr-Sa 13:00-23:59; Su 13:00-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315730701,
+      "lat": 40.4761504,
+      "lon": -3.3684364,
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:postcode": "28803",
+        "addr:street": "Calle de los Batanes",
+        "amenity": "restaurant",
+        "check_date": "2026-10-24",
+        "name": "BaoLab",
+        "phone": "+34614802810",
+        "website": "http://baolab.es"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14426953501,
+      "lat": 40.4799506,
+      "lon": -3.3681017,
+      "tags": {
+        "addr:street": "Calle del Empecinado",
+        "amenity": "bar",
+        "check_date": "2026-11-28",
+        "name": "Old School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 296917013,
+      "center": {
+        "lat": 40.4822929,
+        "lon": -3.3635962
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "9",
+        "addr:postcode": "28801",
+        "addr:street": "Plaza de Cervantes",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "spanish",
+        "description": "Ubicados en el casco histórico, fusionamos la buena gastronomía, la decoración y el ambiente para convertir tu visita en una experiencia única donde comer en Alcalá de Henares.",
+        "name": "Restaurante El Casino",
+        "opening_hours": "Su-Mo 13:30-17:00; Tu-Th 13:30-17:30,20:30-24:00; Fr-Sa 13:30-17:30,20:30-01:00",
+        "phone": "+34 912 65 69 29",
+        "website": "https://www.casinoalcala.es/",
+        "wikidata": "Q30225133",
+        "wikipedia": "es:Círculo de Contribuyentes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 352172751,
+      "center": {
+        "lat": 40.4817502,
+        "lon": -3.36238
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Hostería del Estudiante",
+        "name:en": "Student's Inn",
+        "name:es": "Hostería del Estudiante",
+        "toilets:wheelchair": "no",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 357265157,
+      "center": {
+        "lat": 40.48415,
+        "lon": -3.3405886
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "67",
+        "addr:postcode": "28804",
+        "addr:street": "Avenida Virgen del Val",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Asador Parrilla La Ermita",
+        "outdoor_seating": "yes",
+        "source": "PNOA",
+        "source:date": "2005"
+      }
+    },
+    {
+      "type": "way",
+      "id": 369389986,
+      "center": {
+        "lat": 40.4829577,
+        "lon": -3.3669053
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Restaurante La Cúpula",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 374187507,
+      "center": {
+        "lat": 40.4931696,
+        "lon": -3.339981
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "6",
+        "addr:postcode": "28805",
+        "addr:street": "Camino de los Afligidos",
+        "amenity": "restaurant",
+        "building": "industrial",
+        "building:levels": "2",
+        "cuisine": "regional",
+        "name": "Restaurante Asador Alcalá II"
+      }
+    },
+    {
+      "type": "way",
+      "id": 405649769,
+      "center": {
+        "lat": 40.5050188,
+        "lon": -3.3324044
+      },
+      "tags": {
+        "addr:street": "Calle de Don Juan Tenorio",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "pakistani;thai",
+        "name": "Thai Golden",
+        "source": "PNOA",
+        "source:date": "2011"
+      }
+    },
+    {
+      "type": "way",
+      "id": 493960005,
+      "center": {
+        "lat": 40.4907603,
+        "lon": -3.3451084
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:street": "Calle Ávila",
+        "amenity": "restaurant",
+        "building": "industrial",
+        "name": "Restaurante Cá Sancho",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 501831992,
+      "center": {
+        "lat": 40.4834326,
+        "lon": -3.3434043
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Filato",
+        "opening_hours": "Su,Mo 12:00-19:00, Tu-Th 12:00-02:00, Fr,Sa 12:00-02:30"
+      }
+    },
+    {
+      "type": "way",
+      "id": 503121062,
+      "center": {
+        "lat": 40.4806325,
+        "lon": -3.3806721
+      },
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:postcode": "28802",
+        "addr:street": "Calle de Suecia",
+        "amenity": "bar",
+        "building": "yes",
+        "name": "Bar Los Retiros"
+      }
+    },
+    {
+      "type": "way",
+      "id": 503121064,
+      "center": {
+        "lat": 40.4805372,
+        "lon": -3.3810744
+      },
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:postcode": "28802",
+        "addr:street": "Calle de Suecia",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "spanish",
+        "name": "Restaurante Kyny 3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 503607193,
+      "center": {
+        "lat": 40.4896876,
+        "lon": -3.3494801
+      },
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Luis de Madrona",
+        "amenity": "bar",
+        "building": "yes",
+        "name": "Cervecería Tupamaro",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 504249436,
+      "center": {
+        "lat": 40.496532,
+        "lon": -3.3380745
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:housenumber": "52",
+        "addr:postcode": "28805",
+        "addr:street": "Calle Milán",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "spanish",
+        "name": "Restaurante La Vieja Escuela"
+      }
+    },
+    {
+      "type": "way",
+      "id": 546402790,
+      "center": {
+        "lat": 40.5451942,
+        "lon": -3.3271166
+      },
+      "tags": {
+        "addr:city": "Meco",
+        "addr:street": "Avenida del Acueducto",
+        "amenity": "bar",
+        "building": "yes",
+        "name": "La Cabaña"
+      }
+    },
+    {
+      "type": "way",
+      "id": 733820781,
+      "center": {
+        "lat": 40.4427478,
+        "lon": -3.3660787
+      },
+      "tags": {
+        "amenity": "bar",
+        "building": "yes",
+        "name": "Macoco",
+        "source": "PNOA",
+        "source:date": "2020"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056696992,
+      "center": {
+        "lat": 40.5339915,
+        "lon": -3.3020128
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "El Molino"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1168686430,
+      "center": {
+        "lat": 40.4901668,
+        "lon": -3.3710431
+      },
+      "tags": {
+        "addr:city": "Alcalá de Henares",
+        "addr:postcode": "28806",
+        "addr:street": "Calle Alalpardo",
+        "amenity": "bar",
+        "building": "retail",
+        "name": "Bar Casa Aragón"
+      }
+    }
+  ]
+}
